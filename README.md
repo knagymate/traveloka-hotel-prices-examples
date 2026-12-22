@@ -108,6 +108,8 @@ python compare_sites.py Jakarta 2027-03-18
 
 [compare_sites.py](examples/compare_sites.py) runs this Actor and the [Agoda Hotel Scraper](https://apify.com/knagymate/fast-agoda-scraper) for the same city and night, matches hotels with the same name, and prints both prices with both discounts. The date must be in the future. Two runs of 50 hotels cost about $0.35 on the Free plan. Only hotels with the same name in both results are compared, so expect fewer than 50 matches; raise `MAX_ITEMS` in the script for more. Each site shows one offer per hotel, and the room type can differ.
 
+**Article:** [One site says this hotel was $195. Another says $36. Both charge $35](https://dev.to/knagymate/one-site-says-this-hotel-was-195-another-says-36-both-charge-35-5fe6) compares the discounts of 1,757 hotels in nine cities on both sites.
+
 ## What it costs
 
 You pay per result plus a small start fee. ~1,000 properties ≈ $3.00 on the Free plan.
