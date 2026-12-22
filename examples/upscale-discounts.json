@@ -1,0 +1,13 @@
+{
+  "search": "Bangkok",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "starRating": [
+    "4",
+    "5"
+  ],
+  "propertyTypes": [
+    "HOTEL"
+  ],
+  "maxItems": 50
+}

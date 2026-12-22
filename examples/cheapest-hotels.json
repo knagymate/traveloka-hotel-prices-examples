@@ -1,0 +1,12 @@
+{
+  "search": "Kuala Lumpur",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "sortBy": "lowest_price",
+  "maxPrice": 60,
+  "minReviewScore": "8",
+  "propertyTypes": [
+    "HOTEL"
+  ],
+  "maxItems": 50
+}

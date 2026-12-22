@@ -1,0 +1,11 @@
+{
+  "search": "Jakarta",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "currency": "IDR",
+  "language": "id-id",
+  "propertyTypes": [
+    "HOTEL"
+  ],
+  "maxItems": 50
+}

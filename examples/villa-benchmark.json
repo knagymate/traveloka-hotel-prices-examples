@@ -1,0 +1,13 @@
+{
+  "search": "Ubud",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "adults": 4,
+  "propertyTypes": [
+    "VILLA"
+  ],
+  "facilities": [
+    "POOL"
+  ],
+  "maxItems": 50
+}
